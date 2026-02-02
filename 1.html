@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+body {
+    background-color: papayawhip;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-top: 15px;
+    color: #444;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+input:focus, 
+select:focus, 
+textarea:focus {
+    border-color: #6a11cb;
+    outline: none;
+    box-shadow: 0px 0px 5px rgba(106, 17, 203, 0.4);
+}
+
+.gender-group {
+    margin-top: 10px;
+}
+
+.gender-group input {
+    width: auto;
+    margin-right: 5px;
+}
+
+.gender-group label {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+button {
+    width: 48%;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #6a11cb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5011a8;
+    transform: scale(1.03);
+}
+
+button[type="reset"] {
+    background: #f44336;
+}
+
+button[type="reset"]:hover {
+    background: #d32f2f;
+}
+
+
+    </style>
+</head>
+<body>
+    <div>
+    <form>
+        <label>Name</label>
+        <input type="text" alt="Name" placeholder="Enter your name" required/><br>
+        <label>Last Name</label>
+        <input type="text" alt="Last Name" placeholder="Enter your last name" required/><br>
+        <lable>Email</lable>
+        <input type="email" alt="Email" placeholder="Enter your Email" required/><br>
+        <label>Password</label>
+        <input type="password" alt="Password" placeholder="Enter your Password" required/><br>
+        <label for="Gender">Gender</label><br>
+        <input type="radio" id="Male" name="Gender">Male
+        <input type="radio" id="Female" name="Gender">Female<br>
+        <label>Select an App</label>
+        <select>
+            <option>Instagram</option>
+            <option>Snapchat</option>
+            <option>Twitter</option>
+            <option>Facebook</option>
+        </select><br>
+        <label>comment</label><br>
+        <textarea  placeholder="Please leave a comment. Me and our team hope you have a wonderful day."></textarea><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+    </div>
+</body>
+</html>

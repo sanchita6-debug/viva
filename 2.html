@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+    header {
+    background: white;
+    padding: 15px 0;
+}
+
+.logo {
+    color: pink;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(92, 92, 92);
+}
+
+.nav-links a:hover {
+    color: pink;
+    text-decoration: underline;
+}
+.login-btn {
+    padding: 8px 16px;
+    border: 1px solid pink;
+    border-radius: 20px;
+    text-decoration: none;
+    color: pink;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.signup-btn {
+    padding: 8px 16px;
+    background: pink;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: pink;
+    color: white;
+}
+
+.signup-btn:hover {
+    background: pink;
+}
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;            
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: #f7f7f7;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+</style>
+<body>
+    <header>
+        <nav class="container nav">
+            <h1 class="logo">Sanchita house</h1>
+
+            <ul class="nav-links">
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Info">Info</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+            <div class="nav-btns">
+                <a href="#" class="login-btn">Login</a>
+                <a href="#" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+    <section class="card-container">
+        <div class="card">
+            <h3 style="color: pink;">Card 1</h3>
+            <p style="color: pink;">This is a sample card description.</p>
+        </div>
+
+        <div class="card">
+            <h3 style="color: pink;">Card 2</h3>
+            <p style="color: pink;">This is a sample card description.</p>
+        </div>
+
+        <div class="card">
+            <h3 style="color: pink;">Card 3</h3>
+            <p style="color: pink;">This is a sample card description.</p>
+        </div>
+
+        <div class="card">
+            <h3 style="color: pink;">Card 4</h3>
+            <p style="color: pink;">This is a sample card description.</p>
+        </div>
+    </section>
+
+</body>
+</html>
